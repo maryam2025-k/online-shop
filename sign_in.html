@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Afghan Heritage wear Online shop</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="icon" href="./android-chrome-512x512.png" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=DM+Serif+Display:ital@0;1&family=Great+Vibes&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+     <script src="java-script.js"></script>
+  </head>
+  <body>
+     <button id="toggleTheme"><i class="fa-solid fa-moon"></i></button>
+    <!--header and Navigationbar-->
+    <header>
+      <nav>
+        <div>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="product.html">SHOP</a></li>
+            <li><a href="About_us.html">ABOUT US</a></li>
+          </ul>
+        </div>
+        <div class="logo">
+          <h3>AFGHAN HERITAGE WEAR</h3>
+          <p>TRADITIONAL CLOTHE</p>
+        </div>
+        <div>
+          <ul>
+            <li>
+              <a href="#"
+                ><input type="search" class="search" placeholder="Search"
+              /></a>
+            </li>
+            <li>
+              <a href="Shopping _card.html"
+                ><i class="fa-solid fa-cart-shopping"></i
+              ></a>
+            </li>
+            <li>
+              <a href="sign_in.html"><i class="fa-solid fa-user"></i></a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <section>
+      <div  id="container">
+        <div class="sign-box">
+          <h2>Afghan Heritage Wear</h2>
+           <p id="welcome-text"> Welcome Back! Sign in to explore our new collection.</p>
+           <form  welcome-text="#" method="post" class="form">
+            <label for="Email">Email Adress</label>
+            <input type="email" id="email" name="email" Placeholder="Enter your email" required>
+            <label  for="password"> Passwrod</label>
+            <div><input type="password" id="password" name="password" placeholder=" Enter your password" ></div>
+           <div class="option ">
+          <label><input type="checkbox"  name="remember">remember me </label>
+          <a href="#" class="forget-link" >Forget password</a>
+        </div>
+        <button type="submit" class="sign-button">log in</button>
+        <p class="sign-up"> Dont have an account?<a href="sign_up.html">Create one</a></p>
+          </form>
+          <button id="toggleTheme">Dark Mode</button>
+           <div id="dataBox"></div>
+        </div>
+         <div class="registration-section">
+          <h1>Register</h1>
+       <form id="registerForm"  class="form" display="none">
+          <label>Name:</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+          <span class="error" id="nameError"></span>
+
+          <label>Email:</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+         <span class="error" id="emailError"></span>
+
+         <label>Password:</label>
+         <input type="password" id="password"  placeholder=" Enter your password" required>
+         <span class="error" id="passwordError"></span>
+
+      <button type="submit" class="sign-button">Register</button>
+     </form>
+     
+    </div>
+      </div>
+      
+    </section>
+    <footer><div class="footer-container">
+        <div>
+            <div class="section" ><h4>AFGHAN HERITAGE WEAR</h4>
+            <p>Celebrating Afghan culture with elegant outfits for men, women, and couples.</p></div>
+            <div class="section"><h5>QUICK link</h5><ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="product.html">SHOP</a></li>
+            <li><a href="About_us.html">ABOUT US</a></li>
+            <li><a href="Shopping _card.html">Shopping Bag</a></li>
+            <li><a href="sign_in.html">login/register</i></a></li>
+          </ul>
+        </div>   
+        </div><div class="section"><h5>Contact Us</h5>
+              <div> <ul>
+                <li><a href="m.mohebbe@gmail.com"></a><i class="fa-regular fa-envelope"></i></li>
+                <li><a href="+93783488321"></a><i class="fa-solid fa-mobile-screen"></i></li>
+                <li><a href="www.instagram.com"></a><i class="fa-brands fa-instagram"></i></li>
+                <li><a href="www.faccebook.com"></a><i class="fa-brands fa-facebook"></i></li>
+                <li><a href="www.twitter.com"></a><i class="fa-brands fa-x-twitter"></i></li>
+            </ul></div>
+            </div>
+    </div>
+    <hr><p>©2025 AFGHAN HERITAGE WEAR. ALL right reserved </p>
+   </footer>
+  </body>
+</html>
